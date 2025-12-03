@@ -1,0 +1,35 @@
+/* Typography styles: element defaults and special text classes */
+
+@layer base {
+    h1 {
+        @apply font-bold leading-tight tracking-tight mobile:text-3xl tablet:text-4xl desktop:text-[4rem];
+    }
+    h2 {
+        @apply font-bold leading-tight tracking-tight mobile:text-2xl tablet:text-3xl desktop:text-[2.5rem];
+    }
+    h3 {
+        @apply font-normal leading-none tracking-tight mobile:text-xl tablet:text-2xl desktop:text-[2rem];
+    }
+    h4 {
+        @apply font-bold leading-tight tracking-tight mobile:text-lg tablet:text-xl desktop:text-[1.75rem];
+    }
+    h5 {
+        @apply font-semibold leading-normal tracking-tight mobile:text-base tablet:text-lg desktop:text-2xl;
+    }
+    h6 {
+        @apply font-normal tracking-wide mobile:text-sm tablet:text-base desktop:text-xl;
+    }
+    p {
+        @apply mobile:text-sm text-base;
+    }
+}
+
+@layer components {
+    /* Special text helpers */
+    .link {
+        @apply text-primary text-sm cursor-pointer;
+    }
+   .caption {
+        @apply text-caption font-medium cursor-pointer hover:text-caption/50;
+   }
+}

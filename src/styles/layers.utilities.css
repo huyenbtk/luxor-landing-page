@@ -1,0 +1,14 @@
+/* Utilities layer: custom utility classes */
+
+@layer utilities {
+    /* Add tiny utilities, e.g., .content-auto, .mask-gradient */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        overflow-x: hidden;
+        @apply mobile:px-4 tablet:px-6 desktop:px-0;
+        @media (min-width: 1025px) and (max-width: 1200px){
+            @apply px-6;
+        }
+    }
+}

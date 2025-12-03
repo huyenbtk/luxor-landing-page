@@ -1,0 +1,8 @@
+/* Components layer: component-level styles */
+
+@layer components {
+    /* Add your component styles here, e.g., buttons, cards */
+    .gradient {
+        background: linear-gradient(90deg, #8CF8D2 0%, #41BDC7 100%);
+    }
+}
