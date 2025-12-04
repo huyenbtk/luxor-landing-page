@@ -16,7 +16,7 @@ const steps = [
 ];
 export default function StepsSection() {
     return (
-        <div className="min-h-[calc(100svh-74px)] flex flex-col justify-center py-[clamp(24px,6svh,96px)]">
+        <div className="container min-h-[calc(100svh-74px)] flex flex-col justify-center py-[clamp(24px,6svh,96px)]">
             <h2 className="text-center" data-aos="fade-up">
                 Smart Liquidity, Simple Steps
             </h2>

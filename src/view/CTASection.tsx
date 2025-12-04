@@ -3,7 +3,7 @@ import { Button } from 'shadcn/button';
 
 export default function CTASection() {
     return (
-        <div className="min-h-[calc(100svh-74px)] flex flex-col justify-center py-[clamp(24px,6svh,96px)]">
+        <div className="container min-h-[calc(100svh-74px)] flex flex-col justify-center py-[clamp(24px,6svh,96px)]">
             <div
                 style={{
                     height: '500px',

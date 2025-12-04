@@ -21,7 +21,7 @@ const benefits = [
 
 export default function BenefitsSection() {
     return (
-        <div className="min-h-[calc(100svh-74px)] flex flex-col justify-center space-y-8 py-[clamp(24px,6svh,96px)]">
+        <div className="container min-h-[calc(100svh-74px)] flex flex-col justify-center space-y-8 py-[clamp(24px,6svh,96px)]">
             <h2 className="text-center" data-aos="fade-up">
                 User Benefits
             </h2>

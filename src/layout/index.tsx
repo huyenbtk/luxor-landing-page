@@ -12,7 +12,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     return (
         <div>
             <Header />
-            <div className="container">{children}</div>
+            <div>{children}</div>
             <Footer />
             <ScrollToTopBtn />
         </div>

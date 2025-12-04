@@ -4,7 +4,7 @@ import BoxBorderGradient from 'src/components/custom/BoxBorderGradient';
 
 export default function StrategySection() {
     return (
-        <div className="min-h-[calc(100svh-74px)] flex flex-col justify-center text-center py-[clamp(24px,6svh,96px)]">
+        <div className="container overflow-y-hidden min-h-[calc(100svh-74px)] flex flex-col justify-center text-center py-[clamp(24px,6svh,96px)]">
             <div data-aos="fade-up">
                 <h2>Explore The Strategy</h2>
                 <h6 className="mt-4 max-w-[1000px] mx-auto">
